@@ -1,0 +1,214 @@
+[
+    {
+        "correo": "ana@gmail.com",
+        "id_formulario": 1,
+        "respuestas": [
+            {
+                "pregunta": "pregunta-0",
+                "valor": [
+                    "4"
+                ]
+            },
+            {
+                "pregunta": "pregunta-1",
+                "valor": "Verdadero"
+            }
+        ],
+        "fecha": "2026-01-18 10:00:00"
+    },
+    {
+        "correo": "luis@gmail.com",
+        "id_formulario": 1,
+        "respuestas": [
+            {
+                "pregunta": "pregunta-0",
+                "valor": [
+                    "4"
+                ]
+            },
+            {
+                "pregunta": "pregunta-1",
+                "valor": "Verdadero"
+            }
+        ],
+        "fecha": "2026-01-18 11:30:00"
+    },
+    {
+        "correo": "maria@gmail.com",
+        "id_formulario": 2,
+        "respuestas": [
+            {
+                "pregunta": "pregunta-0",
+                "valor": "Mar\u00eda L\u00f3pez"
+            },
+            {
+                "pregunta": "pregunta-1",
+                "valor": "Verdadero"
+            }
+        ],
+        "fecha": "2026-01-19 09:45:00"
+    },
+    {
+        "correo": "carlos@gmail.com",
+        "id_formulario": 2,
+        "respuestas": [
+            {
+                "pregunta": "pregunta-0",
+                "valor": "Carlos Ruiz"
+            },
+            {
+                "pregunta": "pregunta-1",
+                "valor": "Falso"
+            }
+        ],
+        "fecha": "2026-01-27 10:15:00"
+    },
+    {
+        "correo": "fes@gmail.com",
+        "id_formulario": 2,
+        "respuestas": [
+            {
+                "pregunta": "pregunta-0",
+                "valor": "Carlos Ruiz"
+            },
+            {
+                "pregunta": "pregunta-1",
+                "valor": "Falso"
+            }
+        ],
+        "fecha": "2026-01-27 10:15:00"
+    },
+    {
+        "correo": "alex@gmail.com",
+        "id_formulario": 3,
+        "respuestas": [
+            {
+                "pregunta": "pregunta-0",
+                "valor": [
+                    "2",
+                    "4"
+                ]
+            }
+        ],
+        "fecha": "2026-01-20 14:00:00"
+    },
+    {
+        "correo": "laura@gmail.com",
+        "id_formulario": 3,
+        "respuestas": [
+            {
+                "pregunta": "pregunta-0",
+                "valor": [
+                    "2"
+                ]
+            }
+        ],
+        "fecha": "2026-01-20 15:10:00"
+    },
+    {
+        "correo": "pedro@gmail.com",
+        "id_formulario": 3,
+        "respuestas": [
+            {
+                "pregunta": "pregunta-0",
+                "valor": [
+                    "4"
+                ]
+            }
+        ],
+        "fecha": "2026-01-20 16:30:00"
+    },
+    {
+        "correo": "sofia@gmail.com",
+        "id_formulario": 2,
+        "respuestas": [
+            {
+                "pregunta": "pregunta-0",
+                "valor": "Sof\u00eda Mart\u00edn"
+            },
+            {
+                "pregunta": "pregunta-1",
+                "valor": "Verdadero"
+            }
+        ],
+        "fecha": "2026-01-21 09:00:00"
+    },
+    {
+        "correo": "fr@fcefe.com",
+        "id_formulario": 2,
+        "respuestas": [
+            {
+                "pregunta": "pregunta-0",
+                "valor": "fewfew"
+            },
+            {
+                "pregunta": "pregunta-1",
+                "valor": "Si"
+            }
+        ],
+        "fecha": "2026-01-22 21:48:50"
+    },
+    {
+        "correo": "alex@feefwew.com",
+        "id_formulario": 1,
+        "respuestas": [
+            {
+                "pregunta": "pregunta-0",
+                "valor": [
+                    "4"
+                ]
+            },
+            {
+                "pregunta": "pregunta-1",
+                "valor": "No"
+            }
+        ],
+        "fecha": "2026-01-27 12:34:49"
+    },
+    {
+        "correo": "dqwdqw@gmail.com",
+        "id_formulario": 1,
+        "respuestas": [
+            {
+                "pregunta": "pregunta-0",
+                "valor": [
+                    "3",
+                    "5"
+                ]
+            },
+            {
+                "pregunta": "pregunta-1",
+                "valor": "No"
+            }
+        ],
+        "fecha": "2026-02-02 09:46:50"
+    },
+    {
+        "correo": "davidlealmartin@gmail.com",
+        "id_formulario": 1,
+        "respuestas": [
+            {
+                "pregunta": "pregunta-0",
+                "valor": [
+                    "4"
+                ]
+            },
+            {
+                "pregunta": "pregunta-1",
+                "valor": "Si"
+            }
+        ],
+        "fecha": "2026-02-02 10:19:27"
+    },
+    {
+        "correo": "davidlealmartin@gmail.com",
+        "id_formulario": 4,
+        "respuestas": [
+            {
+                "pregunta": "pregunta-0",
+                "valor": "No"
+            }
+        ],
+        "fecha": "2026-02-12 11:09:18"
+    }
+]

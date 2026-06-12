@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="ver_formulario">ENFOR - Ver Formulario</title>
+    <style>
+        html.i18n-loading body {
+            visibility: hidden;
+        }
+    </style>
+    <script>
+        document.documentElement.classList.add("i18n-loading");
+    </script>
+    <!--  Jquery  -->
+    <script src="../Js/jquery.js"></script>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/disenio-crear-formulario.css">
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand">
+                <i class="bi bi-clipboard-check me-2"></i>
+                ENFOR
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <!-- Selector de idiomas -->
+                    <li class="nav-item dropdown me-3">
+                        <a class="nav-link dropdown-toggle d-flex align-items-center" id="languageDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="bi bi-translate me-1"></i>
+                            <span id="current-language" data-i18n="idioma_seleccionado">Español</span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="languageDropdown">
+                            <li><a class="dropdown-item language-option" href="javascript:void(0)" data-lang="es">🇪🇸 Español</a></li>
+                            <li><a class="dropdown-item language-option" href="javascript:void(0)" data-lang="en">🇺🇸 English</a></li>
+                            <li><a class="dropdown-item language-option" href="javascript:void(0)" data-lang="de">🇩🇪 Deutsch</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+<!-- Contenedor principal centrado -->
+<div class="container-fluid d-flex justify-content-center align-items-center min-vh-100 mt-4">
+    <div class="row w-100 justify-content-center">
+        <div class="col-md-8 col-lg-6">
+            <div class="card">
+                <div class="card-header">
+                    <h3 id="titulo-formulario">Cargando formulario...</h3>
+                </div>
+                <div class="card-body">
+                    <p id="descripcion-formulario" class="text-muted mb-4"></p>
+
+                    <form id="form-formulario">
+                        <div id="div-preguntas"></div>
+
+                        <button type="submit" class="btn btn-primary w-100 mt-3" data-i18n="boton_enviar_formulario">
+                            <i class="bi bi-send me-1"></i> Enviar Formulario
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+ <!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../Backend/Logica/Js/traducciones.js"></script>
+    <script src="../../Backend/Logica/Js/ver-formulario.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,92 @@
+[
+    {
+        "id": 3,
+        "titulo": "Experiencia web3",
+        "descripcion": "Usabilidad del sitio web",
+        "categoria": "Web",
+        "preguntas": [
+            {
+                "numero": 1,
+                "texto": "¿La web es fácil de usar?",
+                "tipo": "texto",
+                "respuesta_correcta": "¿La web es fácil de usar?",
+                "opciones": []
+            },
+            {
+                "numero": 2,
+                "texto": "Valora la velocidad de carga",
+                "tipo": "valoracion",
+                "opciones": []
+            }
+        ],
+        "fecha_creacion": "2026-01-27 09:15:00"
+    },
+    {
+        "id": 4,
+        "titulo": "Atención al cliente",
+        "descripcion": "Calidad del soporte recibido",
+        "categoria": "Soporte",
+        "preguntas": [
+            {
+                "numero": 1,
+                "texto": "¿Te ayudaron a resolver el problema?",
+                "tipo": "texto",
+                "opciones": [],
+                "respuesta_correcta": null
+            }
+        ],
+        "fecha_creacion": "27-01-2026 17:46:49"
+    },
+    {
+        "id": 5,
+        "titulo": "Pandora",
+        "descripcion": "fewewf",
+        "categoria": "fewwefew",
+        "preguntas": [
+            {
+                "numero": 1,
+                "texto": "Prueba",
+                "tipo": "valoracion",
+                "opciones": []
+            },
+            {
+                "numero": 2,
+                "texto": "fweefw",
+                "tipo": "texto",
+                "respuesta_correcta": "fweefw",
+                "opciones": []
+            },
+            {
+                "numero": 3,
+                "texto": "fweefewf",
+                "tipo": "sino",
+                "respuesta_correcta": "",
+                "opciones": []
+            },
+            {
+                "numero": 4,
+                "texto": "fewfwe",
+                "tipo": "texto",
+                "respuesta_correcta": "fewfwe",
+                "opciones": []
+            }
+        ],
+        "fecha_creacion": "23-01-2026 10:15:42"
+    },
+    {
+        "id": 6,
+        "titulo": "2",
+        "descripcion": "2",
+        "categoria": "avf",
+        "preguntas": [
+            {
+                "numero": 1,
+                "texto": "2",
+                "tipo": "sino",
+                "opciones": [],
+                "respuesta_correcta": null
+            }
+        ],
+        "fecha_creacion": "12-02-2026 10:48:16"
+    }
+]

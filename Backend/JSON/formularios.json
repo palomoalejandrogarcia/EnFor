@@ -1,0 +1,95 @@
+[
+    {
+        "id": 1,
+        "titulo": "Examen matem\u00e1ticas",
+        "descripcion": "Prueba b\u00e1sica",
+        "categoria": "Educaci\u00f3n",
+        "preguntas": [
+            {
+                "numero": 1,
+                "texto": "2 + 2 = ?",
+                "tipo": "opcion_multiple",
+                "opciones": [
+                    "2",
+                    "3",
+                    "4",
+                    "5"
+                ],
+                "respuesta_correcta": [
+                    "4"
+                ]
+            },
+            {
+                "numero": 2,
+                "texto": "5 es mayor que 3",
+                "tipo": "verdadero_falso",
+                "opciones": [],
+                "respuesta_correcta": "Verdadero"
+            }
+        ],
+        "fecha_creacion": "2026-01-27 09:15:00"
+    },
+    {
+        "id": 2,
+        "titulo": "Registro de usuario",
+        "descripcion": "Datos personales",
+        "categoria": "Registro",
+        "preguntas": [
+            {
+                "numero": 1,
+                "texto": "Nombre completo",
+                "tipo": "texto",
+                "opciones": [],
+                "respuesta_correcta": null
+            },
+            {
+                "numero": 2,
+                "texto": "\u00bfAcepta t\u00e9rminos?",
+                "tipo": "verdadero_falso",
+                "opciones": [],
+                "respuesta_correcta": null
+            }
+        ],
+        "fecha_creacion": "2026-01-15 11:20:00"
+    },
+    {
+        "id": 3,
+        "titulo": "Test de l\u00f3gica",
+        "descripcion": "Evaluaci\u00f3n l\u00f3gica b\u00e1sica",
+        "categoria": "Educaci\u00f3n",
+        "preguntas": [
+            {
+                "numero": 1,
+                "texto": "Selecciona n\u00fameros pares",
+                "tipo": "opcion_multiple",
+                "opciones": [
+                    "1",
+                    "2",
+                    "3",
+                    "4"
+                ],
+                "respuesta_correcta": [
+                    "2",
+                    "4"
+                ]
+            }
+        ],
+        "fecha_creacion": "21-01-2026 17:46:49"
+    },
+    {
+        "id": 4,
+        "titulo": "2",
+        "descripcion": "2",
+        "categoria": "keufg",
+        "preguntas": [
+            {
+                "numero": 1,
+                "texto": "2",
+                "tipo": "verdadero_falso",
+                "opciones": [],
+                "respuesta_correcta": "Verdadero"
+            }
+        ],
+        "fecha_creacion": "12-02-2026 10:43:16"
+    }
+]

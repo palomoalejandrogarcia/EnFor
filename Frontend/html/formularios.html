@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-i18n="titulo_pagina_formularios">ENFOR - Formularios</title>
+    <style>
+        html.i18n-loading body {
+            visibility: hidden;
+        }
+    </style>
+    <script>
+        document.documentElement.classList.add("i18n-loading");
+    </script>
+    <!--  Jquery  -->
+    <script src="../Js/jquery.js"></script>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css" />
+    <!-- Nuestro CSS personalizado -->
+    <link rel="stylesheet" href="../css/disenio-formulario.css" />
+        <!--  Libreria para crear los informes  -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.28/jspdf.plugin.autotable.min.js"></script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="inicio.html">
+                <i class="bi bi-clipboard-check me-2"></i>
+                ENFOR
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <!-- Selector de idiomas -->
+                    <li class="nav-item dropdown me-3">
+                        <a class="nav-link dropdown-toggle d-flex align-items-center" id="languageDropdown"
+                            role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="bi bi-translate me-1"></i>
+                            <span id="current-language" data-i18n="idioma_seleccionado">Español</span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="languageDropdown">
+                            <li><a class="dropdown-item language-option" href="javascript:void(0)" data-lang="es">🇪🇸 Español</a></li>
+                            <li><a class="dropdown-item language-option" href="javascript:void(0)" data-lang="en">🇺🇸 English</a></li>
+                            <li><a class="dropdown-item language-option" href="javascript:void(0)" data-lang="de">🇩🇪 Deutsch</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <div class="col-lg-2 col-md-3 d-none d-md-block sidebar">
+                <div class="pt-4">
+                    <ul class="nav flex-column">
+                        <li class="nav-item">
+                            <a class="nav-link" href="inicio.html">
+                                <i class="bi bi-house-door"></i>
+                                <span data-i18n="inicio"></span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="formularios.html">
+                                <i class="bi bi-file-text"></i>
+                                <span data-i18n="formularios"></span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="encuestas.html">
+                                <i class="bi bi-clipboard-data"></i>
+                                <span data-i18n="encuestas"></span>
+                            </a>
+                        </li>
+                                                <li class="nav-item">
+                            <a class="nav-link" href="#estadisticasSubmenu" data-bs-toggle="collapse"
+                                aria-expanded="false">
+                                <i class="bi bi-bar-chart"></i>
+                                <span data-i18n="estadisticas">Estadísticas</span>
+                            </a>
+                            <ul class="collapse list-unstyled ps-3" id="estadisticasSubmenu">
+                                <li>
+                                    <a class="nav-link" href="" id="btn-diario" data-section="daily">
+                                        Diario
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="nav-link" href="" id="btn-mensual" data-section="monthly">
+                                        Mensual
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="nav-link" href="" id="btn-anual" data-section="annual">
+                                        Anual
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <hr class="my-4">
+
+                    <div class="px-3">
+                        <h6 class="text-uppercase text-muted small fw-bold" data-i18n="formularios_recientes_mayus">Formularios Recientes</h6>
+                        <ul class="list-unstyled mt-3" id="recent-forms-list">
+                            <!-- Que aparezca los formularios que han sido vistos recientemente -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="col-lg-10 col-md-9 ms-sm-auto main-content" id="main-content">
+                <!-- Forms Section -->
+                <section id="forms-section">
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <h2 class="h3 fw-bold" data-i18n="mis_formularios">Mis Formularios</h2>
+                    </div>
+
+                    <!-- Filtros de búsqueda -->
+                    <div class="row mb-4">
+                        <div class="col-12">
+
+                            <div class="d-flex align-items-center justify-content-between gap-3">
+
+                                <!-- IZQUIERDA: BUSCADOR -->
+                                <div class="input-group w-50">
+                                    <input type="text" class="form-control" id="search-forms"
+                                        placeholder="" data-i18n-placeholder="buscar_formularios" />
+                                    <button class="btn btn-outline-primary" type="button" id="search-button"
+                                        title="" data-i18n-title="filtrar_formularios">
+                                        <i class="bi bi-search"></i>
+                                    </button>
+                                </div>
+
+                                <!-- DERECHA: BOTÓN -->
+                                <a href="crear-formulario.html" class="btn btn-primary">
+                                    <i class="bi bi-plus-lg me-2"></i> <span data-i18n="nuevo_formulario">Nuevo Formulario</span>
+                                </a>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="row" id="forms-list">
+                        <!-- Forms will be loaded here dynamically -->
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Nuestro JS de traducciones -->
+    <script src="../../Backend/Logica/Js/traducciones.js"></script>
+    <script src="../../Backend/Logica/Js/formularios.js" defer></script>
+
+        <!--  canvas para el grafico del informe -->
+    <canvas id="graficoAnual" width="800" height="350" style="display:none;"></canvas>
+
+    <!--  Logica informes -->
+      
+    <script src="../../Backend/Logica/Js/generar-informe-diario.js"></script>
+    <script src="../../Backend/Logica/Js/generar-informe-mensual.js"></script>
+    <script src="../../Backend/Logica/Js/generar-informe-anual.js"></script>
+</body>
+
+</html>

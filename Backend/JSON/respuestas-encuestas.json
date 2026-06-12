@@ -1,0 +1,103 @@
+[
+    {
+        "email": "alex@gmail.com",
+        "id_encuesta": 3,
+        "fecha": "2026-01-27 15:00:00",
+        "respuestas": [
+            {
+                "pregunta": 1,
+                "valor": "Sí"
+            },
+            {
+                "pregunta": 2,
+                "valor": "4"
+            }
+        ]
+    },
+    {
+        "email": "laura@gmail.com",
+        "id_encuesta": 3,
+        "fecha": "2026-01-27 18:20:00",
+        "respuestas": [
+            {
+                "pregunta": 1,
+                "valor": "Más o menos"
+            },
+            {
+                "pregunta": 2,
+                "valor": "3"
+            }
+        ]
+    },
+    {
+        "email": "pedro@gmail.com",
+        "id_encuesta": 4,
+        "fecha": "2026-01-21 09:00:00",
+        "respuestas": [
+            {
+                "pregunta": 1,
+                "valor": "Sí, rápido"
+            }
+        ]
+    },
+    {
+        "email": "sofia@gmail.com",
+        "id_encuesta": 4,
+        "fecha": "2026-01-21 10:15:00",
+        "respuestas": [
+            {
+                "pregunta": 1,
+                "valor": "Tardaron un poco"
+            }
+        ]
+    },
+    {
+        "email": "fwe@gmail.com",
+        "id_encuesta": 3,
+        "fecha": "2026-01-23 10:05:25",
+        "respuestas": [
+            {
+                "pregunta": 1,
+                "valor": "fewfew"
+            },
+            {
+                "pregunta": 2,
+                "valor": "3"
+            }
+        ]
+    },
+    {
+        "email": "ffwefewfew@gmail.com",
+        "id_encuesta": 5,
+        "fecha": "2026-01-23 10:17:07",
+        "respuestas": [
+            {
+                "pregunta": 1,
+                "valor": "3"
+            },
+            {
+                "pregunta": 2,
+                "valor": "feefw"
+            },
+            {
+                "pregunta": 3,
+                "valor": "Nein"
+            },
+            {
+                "pregunta": 4,
+                "valor": "fewwef"
+            }
+        ]
+    },
+    {
+        "email": "davidlealmartin@gmail.com",
+        "id_encuesta": 6,
+        "fecha": "2026-02-12 11:09:39",
+        "respuestas": [
+            {
+                "pregunta": 1,
+                "valor": "No"
+            }
+        ]
+    }
+]
